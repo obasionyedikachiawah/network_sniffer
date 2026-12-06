@@ -1,0 +1,28 @@
+# python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS code settigs
+.vscode/
+
+# operating system files
+.DS_Store
+thumbs.db
+desktop.ini
+
+# log files 
+*.log
+
+# temporary files
+*.tmp
+*.bak
